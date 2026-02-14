@@ -1,0 +1,9 @@
+{
+  "files.associations": {
+    "math.h": "c",
+    "main.C": "cpp",
+    "neurone.h": "c",
+    "stdlib.h": "c",
+    "cmath": "cpp"
+  }
+}
